@@ -5,7 +5,7 @@
 
 ## 1. Snapshot
 - **Class / Ascendancy:** Slam Warrior — **Titan** (`8/8` Ascendancy complete via zero-Honour Trial of Chaos + Trialmaster)
-- **Level / Content:** **Level 85** — Clearing Endgame **Tier 15 Maps** & **20-Room Trial of Chaos** comfortably
+- **Level / Content:** **Level 87** (~40 hours played) — Clearing Endgame **Tier 15 Maps** & **30-Room Trial of Chaos** deathless
 - **Campaign Passives:** **`24/24`** Weapon Set Passive Skill Points complete
 - **Permanent Quest Choice:** **Venom Draught of the Veil** (`+30%` Elemental Ailment Threshold)
 - **Attributes:** **`253` Str / `49` Dex / `50` Int** *(swapped 2× `+5 Str` travel nodes → `+5 Int` in place to unlock Lvl 19–20 `Time of Need` & Lvl 12 `Herald of Ice`)*
@@ -57,6 +57,7 @@
   - Run 1 (pre-overhaul, tense): `Jiquani's Soul Core of Severing` (~12 Div), `Radiance` (~3.4 Div), `2x Divines` + `1x` ground Div + 2 Fates → funded the full 9/9 endgame gear overhaul.
   - Run 2 (post-overhaul, smooth): `3x Divines` + `24x Chaos` (w/ `10c` Double Down) + `Soul Core of Azcapa` + `2x Citaqualotl` (~4.5+ Div).
   - Run 3 (low-roll, early Random Mod gave `-15%` Res → smartly cashed out at 20): `1x Divine` + `2x Citaqualotl` + `Cholotl's` / `Tacati's` + `3x Chaos` + `Greater Exalt` (~1.5–2+ Div); discovered the Double Down stack-overflow eating bug on `7/3` Orbs of Chance.
+  - **Run 4 (FIRST DEATHLESS 30-ROOM CLEAR!):** **`Jiquani's Soul Core of Quaking`** (`~8.1 Div`) + **`4x Divine Orbs`** + `15x Chaos` + `55x Exalts` + `Citaqualotl` / `Squalls` / `Zalatl` / `Topotante` / `Tzamoto` / `Tacati` / `2x Vizoma` / `Rallying` (**`~13.5+ Divines`** single run; only real danger was the Room 30 boss!).
 
 ---
 

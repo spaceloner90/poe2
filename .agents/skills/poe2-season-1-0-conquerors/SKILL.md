@@ -31,9 +31,12 @@ description: >-
 
 ## 3. Trial of Chaos (Patch 1.0 Overhaul: 10 / 20 / 30 Rooms & Trialmaster)
 - **Leave & Resume Safely:** Progress saves to your character at the **Temple of Chaos Altar** (not a 15-minute instance timer). You can log out for hours/overnight **between rooms** (after finishing a room, before starting the next) and resume right where you left off.
-- **Continuing (Rooms 11–20 / 21–30):**
+- **Continuing (Rooms 11–20 / 21–30) & Wagers:**
   - Keeps your pending loot pot at risk (death wipes uncollected rewards) while ramping **Item Rarity & reward tiers** on the *upcoming* 10 rooms. It does **not** automatically double your previous 10 rooms' rewards.
+  - **`Wager of the Present` / `Wager of the Future`:** Only double **Currency Items** (Orbs: Divines, Chaos, Exalts, Vaals, etc.)—they **never** double **Soul Cores** (Socketables/Augments) or gear! `Present` acts retroactively on your entire uncollected pot (stacks `2× → 4×` if taken twice, at `+1 Tier` to all active mods each time); `Future` applies only to upcoming offered currency rooms.
+  - **`Wager of Rerolling`:** Upgrades 2 existing mods by `+1 Tier` and rerolls all *pending* currency rewards (can downgrade Divines into Exalts and wipe doubled stack sizes—never take after `Present` or with valuable currency in the pot).
   - **Never take the Random Mod early** if planning a 20–30 room push—rolling `-15%` Max Res, `Ruin`, `Petrification`, or severe Recovery reduction kills deep-run safety.
+  - **Survival Rooms (verified 1.0):** Killing monsters **actively speeds up the countdown timer**—clear packs for much faster rooms/hr (only kite/hide in a corner on sketchy deep rooms if surviving rippy mods matters more than speed).
 - **Double Down Currency Wager (Room 10 / 20 Checkpoints):**
   - Separate side bet where the Trialmaster randomly rolls a currency + stack (`20 Exalts`, `10 Chaos`, `3 Chance`, `Divines`, etc.). Finishing the next 10 rooms drops **2× that exact wager**.
   - **CRITICAL UI WARNING:** The wager slot **EATS any overflow** if you drop a full stack instead of splitting! (E.g., putting `7/3` Orbs of Chance only pays out `6`—deleting the extra 4!) **Always `Shift + Click` the exact wager amount.**
