@@ -51,6 +51,7 @@
 ---
 
 ## 4. Notable Progression & Farming Milestones
+- **Midgame Budget Bridge (Acts 4–6 & Entry Maps):** Rebuilt nearly every slot for **`1–5 Chaos` per piece** (~25c total: `1c` lvl 45 `Tidebreaker`, `5c` `Dusk Keep`, `3c` `Carrion Ward`, `3c` `Chimeric Hoof`, `5c` `Dusk Grip`, `5c` `Doom Gorget`, `1c` `Oblivion Twine`, `1c` `Dragon Loop`, `3c` `Empyrean Coil`), then **Verisium-Runeforged all ≤ Req Lvl 55 armour pieces** for pure-upside Runic Ward with zero Armour loss—making Acts 4–6, early Maps, and 10-Room Chaos effortless on a tiny budget.
 - **Ascendancy:** Completed 8/8 via zero-Honour Trial of Chaos + Trialmaster; immediately cleared Tier 15 maps at lvl 77.
 - **24/24 Passives Recovery:** Caught missing Act 2 `Kabala, Constrictor Queen` (`22/24 → 24/24`)—and she dropped a **Lvl 8 Uncut Spirit Gem** (`~1.2 Div`!).
 - **20-Room Trial of Chaos Hauls:**
