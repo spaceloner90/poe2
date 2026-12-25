@@ -1,0 +1,80 @@
+---
+name: poe2-season-1-0-conquerors
+description: >-
+  Path of Exile 2 Patch 1.0 / 1.0.1 (Conquerors of Wraeclast) seasonal mechanics,
+  economy sleepers, Verisium Runeforging, Aldur's Legacy arbitrage, Trial of Chaos
+  (20-30 room pushes, Double Down wager bug, Trialmaster Fates), Withered Willow
+  anointing, and Acts 1-6 24/24 campaign passive checklist. Use for 1.0-specific
+  mechanics and league economy questions.
+---
+
+# PoE2 Patch 1.0 / 1.0.1 — Conquerors of Wraeclast Guide
+
+> **Always verify Patch 1.0 details:** Never rely on Early Access (0.1–0.4) assumptions—many mechanics, gem interactions, drop pools, and Chance bases changed in 1.0.
+
+## 1. Verisium Runeforging & Runic Ward (Patch 1.0)
+- **Unique Runeforging (`Base → Runeforged → Runemastered`):**
+  - Upgrades low-level uniques at the Forgemaster's Bench using Refined Verisium + Expedition boss Crests (`type=Verisium` on `poe.ninja`).
+  - **Endgame Self-Runeforging Arbitrage:** Always price-check `uncorrupted high-ilvl/high-roll base unique + Verisium + Boss Crest` on Ange vs. finished Runeforged listings on Trade. Finished copies often carry huge markups (e.g., self-Runeforging an `ilvl 79+` `Runeforged Tidebreaker` for ~10c vs. 1–2+ Div on Trade).
+  - **Guardrails:** Corrupted uniques **cannot** be Runeforged. Item-granted skill levels scale off **`Item Level`**—buy `ilvl 78–82+` bases. Never recommend multi-Chaos Runeforged uniques for casual campaign leveling when 1–2 Exalt rares beat them.
+- **Non-Unique Runic Ward Forging (`Verisium Anvil`):**
+  - Converts non-unique Armour into a `Runeforged` base granting **Runic Ward** (extra hit pool beneath Life absorbing fatal hits at 1 HP; regens 5%/s; does not benefit from Leech/Flasks).
+  - **Verified `≤ Level 55` pure-upside cutoff checks Base Required Level, NOT Item Level** (e.g., an ilvl 60 / Req Lvl 54 `Colosseum Plate` kept 100% of its Armour and gained free Runic Ward with all mods/runes intact).
+  - For **Req Lvl 56+ endgame Armour**, Runeforging trades `~20%` local Armour for large Runic Ward (e.g., `2,161 → 1,695` Arm for `+283` Ward on an `Ornate Plate`)—often a net one-shot & Chaos EHP gain for Leech/Regen builds, at the cost of permanently lower displayed Armour for resale searches.
+
+## 2. `Aldur's Legacy` & Pre-Extracted `Legacy of ...` Runes
+- **How it works:** Socket **`Aldur's Legacy`** directly into an empty Augment Socket on an uncorrupted **Kalguuran or Ezomyte Unique** → permanently destroys the unique and produces a preset **`Socket-bound`** **`Legacy of [Unique]`** rune (max **1** `Aldur's Legacy` rune equipped per character; locked to the original item class; you cannot choose which mod is extracted).
+- **Huge Market Arbitrage:**
+  - Blank **`Aldur's Legacy`** trades on **Ange (`Runes`)** at `~88–140 Divines` (setting the price ceiling for ultra-meta Legacies like **`Legacy of Blackbraid`** at `~150 Div`).
+  - Pre-extracted off-meta / mid-demand Legacies trade on the **Item Trade Market** at massive discounts (e.g., `Legacy of Hrimnor's Hymn` ~`23 Div`, `Legacy of Horns of Brynden` ~`12 Div`, `Legacy of Facebreaker` ~`1 Div`). Always search `Legacy of ...` on Trade before assuming it costs `140 Div`!
+  - **Warning:** `Legacy of ...` runes are **`Socket-bound`**—once socketed, they can never be removed (overwriting destroys them).
+
+## 3. Trial of Chaos (Patch 1.0 Overhaul: 10 / 20 / 30 Rooms & Trialmaster)
+- **Leave & Resume Safely:** Progress saves to your character at the **Temple of Chaos Altar** (not a 15-minute instance timer). You can log out for hours/overnight **between rooms** (after finishing a room, before starting the next) and resume right where you left off.
+- **Continuing (Rooms 11–20 / 21–30):**
+  - Keeps your pending loot pot at risk (death wipes uncollected rewards) while ramping **Item Rarity & reward tiers** on the *upcoming* 10 rooms. It does **not** automatically double your previous 10 rooms' rewards.
+  - **Never take the Random Mod early** if planning a 20–30 room push—rolling `-15%` Max Res, `Ruin`, `Petrification`, or severe Recovery reduction kills deep-run safety.
+- **Double Down Currency Wager (Room 10 / 20 Checkpoints):**
+  - Separate side bet where the Trialmaster randomly rolls a currency + stack (`20 Exalts`, `10 Chaos`, `3 Chance`, `Divines`, etc.). Finishing the next 10 rooms drops **2× that exact wager**.
+  - **CRITICAL UI WARNING:** The wager slot **EATS any overflow** if you drop a full stack instead of splitting! (E.g., putting `7/3` Orbs of Chance only pays out `6`—deleting the extra 4!) **Always `Shift + Click` the exact wager amount.**
+- **Trialmaster Pinnacle Boss & Fates (`Cowardly`, `Deadly`, `Victorious`):**
+  - **Zero risk to Trial loot if done in order:** Claim and pick up all Room 10/20 Trial of Chaos loot **FIRST**, then insert the 3 Fates into the Trialmaster door—only the 3 Fates are risked (don't fight him after a run with brutal afflictions).
+  - **Economy (Sell vs. Run):** 4th Ascendancy carries and `The Adorned` gamblers bid Fate sets up so ~8/10 solo kills lose money (`Glimpse of Chaos` / `Zerphi's Genesis`). **Sell Fates on Ange** for steady profit; only run an occasional self-found set as a fun `The Adorned` / `Mahuxotl's` / `Hateforge` lottery ticket.
+
+## 4. Amulet Anointing, Conquerors Mechanics & Patch 1.0.1 Highlights
+- **Amulet Anointing (Instilling):** Uses **3 Liquid Emotions** (renamed from Distilled Emotions; `poe.ninja` `type=Delirium`). Unlocked in Endgame via **The Withered Willow**: enter a Delirium Mirror in a map → complete *"Strange Reflection"* (free Elder Madox) → visit The Withered Willow → kill **5 Map Bosses while Delirium fog is active** → unlocks the **Decanter of Madness**.
+- **Conquerors of Wraeclast League Mechanics:**
+  - **Green Flags:** Optional encounters unlocking troop types for Varric's army (no permanent character stats). Clear ones on your path; skip full-clearing dead ends.
+  - **Patch 1.0.1 changes:** Added `Enriched Crimson` / `Bloodstone Amulets`; removed Mausoleum slog before **Sevira, Sovereign of Silas** and buffed her to Pinnacle loot + unlimited revives + **Corrupted Blood** skills; overhauled Sanguar Essences (`Essence of the Sanguar`, `Bloodbound Essence`, `Bat Idol`, `Goldshaper` mace); rounded up Tablet effect reductions.
+
+## 5. Acts 1–6 Campaign `24/24` Weapon Set Passives Checklist
+- Check top-right of the Passive Tree (`Weapon Set: 24/24`; `/passives` may print nothing or be filtered).
+- **Most-missed no-`+`-icon culprits (stuck at `22/24`):**
+  1. **Act 6 — Talk to Doryani** in `The Ziggurat Refuge` after the final boss (dialogue reward, no drop, no map `+`).
+  2. **Act 6 — `Oriana's Dream`** (`Church of the Fractured`, unlocks via Hooded One after Asala/Doryani/Tavakai dreams).
+  3. **Act 3 *Past* — `Sacrificial Heart`** (random drop in `Aggorat`/`Utzaal` → stab at Aggorat Altar; no `+` until drop).
+  4. **Undiscovered `?` side zones** (e.g., Act 5 `Den of Pleasure` / Theater of Flesh; Act 2 `Keth` Kabala).
+  5. **Unused `Book of Specialisation` / `Mist-shrouded Tome`** sitting in stash/inventory.
+- **Full 12-Reward List (`+2` each):**
+  - **Act 1:** The Crowbell *(Hunting Grounds)* · Una's Lute *(Ogham Farmlands → Una)*
+  - **Act 2:** Kabala, Constrictor Queen *(Keth)* · Final Letter *(Deshar → Shambrin)*
+  - **Act 3:** Mighty Silverfist *(Jungle Ruins)* · Sacrificial Heart *(Aggorat Past)*
+  - **Act 4:** Dark Mists / Blind Beast *(Journey's End)* · Yama the White *(Halls of the Dead)*
+  - **Act 5:** The Grand Arena *(Armando/Thrax)* · Theater of Flesh *(Den of Pleasure)*
+  - **Act 6:** Oriana's Dream *(Church of the Fractured)* · Doryani turn-in *(Ziggurat Refuge)*
+
+## 6. Patch 1.0 League Economy Sleepers & Traps
+- **Reverse-Tier Arbitrage (Endgame flood vs. Campaign scarcity):**
+  - **`Greater Iron Rune`** (Req Lvl 30, `+18%` Phys) is **~4× cheaper AND stronger** than Regular `Iron Rune` (`~4.4 Ex` vs. `~18 Ex`). Always buy `Greater` runes at lvl 30+ and sell Lesser/Regular Iron & Body Runes on Ange!
+  - **`Greater Essence of Abrasion`** is far cheaper than **Regular/Lesser `Essence of Abrasion`** (twink crafters buy low-tier Abrasion—sell Lesser/Regular on Ange!).
+- **Uncut Gem Price Spikes (`type=UncutGems`):**
+  - **Uncut Spirit Gems:** **Lvl 8 (`~1–1.2 Div`**, drops in Act 2 Keth!) and **Lvl 14 (`~60 Ex`**, min tier for meta Spirit skills) spike massively; Lvl 4/9/15–16/19/20 also hold strong value while **Lvl 12–13 & 17–18** are dirt-cheap surplus tiers.
+  - **Uncut Support (`Lvl 2–5`) & Skill Gems (`Lvl 1/5/7/8/11/19/20`):** Worth multiple Exalts (don't leave on the floor!); Lvl 18 Skill Gems are the cheap map floor.
+- **Campaign Crafting Mats to Sell on Ange (Don't burn on leveling gear!):**
+  - **Forgemarks:** Sell `Sanguar Oil`, `Vermilion Gold`, `Sanguar Resin` (checks `ilvl ≤ 35`, not req lvl!), and all endgame Forgemarks/Bloodvials. Only `Sanguar Thread`, `Crimson Iron`, and `Scarlet Hide` are ~1 Exalt.
+  - **Abyss Bones:** Sell `Gnawed` (~6–12 Ex), `Preserved`, and `Ancient` bones.
+  - **Basic Orbs:** Never burn `Greater` / `Perfect` Transmute, Augment, Regal, Chaos, or Exalted Orbs on campaign gear.
+- **Ascendancy Entry Keys:** **3-Floor `Djinn Baryas` (`Area Level 60–74`)** cost `~100 Ex` because T11–T15 maps only drop 4-floor Baryas—skip buying them and run a cheap 10-trial lvl 75+ `Inscribed Ultimatum` + 3 Fates (zero Honour!) for 7th/8th Ascendancy.
+- **Low-Tier Waystones (T1–T3):** T1 sells ~4–5 Ex, T2–T3 ~3 Ex; Doryani stocks limited batches per level-up and scales upward as you clear higher tiers.
+- **White Chance-Orb Bases (NeverSink `1.0.1a`):** **`Heavy Belt`**, **`Utility Belt`**, **`Silver Charm`**, and Exceptional (`Quality >= 24%` or extra socket) whites. *(Unlike EA 0.1, `Astramentis` and `Dream Fragments` are cheap in 1.0, so white `Stellar Amulet` / `Sapphire Ring` are no longer big Chance bases.)*
+- **Ignore Twink Showcase Listings:** Low-level bases inflated via ilvl-35 `Sanguar Resin` for dozens of Divines are twink flexes, not endgame upgrades.

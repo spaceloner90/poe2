@@ -1,0 +1,16 @@
+# Third-party tools (installed locally, referenced in README.md)
+PathOfBuilding-PoE2/
+Exiled-Exchange-2/
+NeverSink-Filter-for-PoE2/
+
+# Local logs and temporary files
+scripts/*.log
+*.log
+*.tmp
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

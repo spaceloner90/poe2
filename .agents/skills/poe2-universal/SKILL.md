@@ -1,0 +1,93 @@
+---
+name: poe2-universal
+description: >-
+  Evergreen Path of Exile 2 mechanics, trade search rules, live poe.ninja economy
+  API workflow, Trade League buy-vs-craft strategy, Vaal Orb corruption rules
+  (Unique vs. Rare), Jewellery Catalysts, Flasks/Charms, Weapon Set swapping,
+  and local Path of Building 2 data verification. Use across any character or league.
+---
+
+# Path of Exile 2 — Universal Mechanics, Trade & Economy
+
+## 1. Local Data Verification & Live Economy API
+- **Verify mechanics from local Path of Building 2 game data** whenever available instead of guessing from memory or PoE1 habits:
+  - Item modifiers: `PathOfBuilding-PoE2/Data/ModItem.lua`
+  - Socketables (Runes / Soul Cores / Idols / Gazes / Legacies): `PathOfBuilding-PoE2/Data/ModRunes.lua`
+  - Jewels & Corrupted implicits: `PathOfBuilding-PoE2/Data/ModJewel.lua`, `Data/ModCorrupted.lua`
+  - Flasks & Charms: `PathOfBuilding-PoE2/Data/ModFlask.lua`, `Data/ModCharm.lua`, `Data/Bases/flask.lua`, `Data/Uniques/flask.lua`
+  - Skills & Supports: `PathOfBuilding-PoE2/Data/Skills/act_*.lua`, `sup_*.lua`, `Data/Gems.lua`
+  - Formulas & Tree: `PathOfBuilding-PoE2/Modules/CalcOffence.lua`, `Modules/CalcTools.lua`, `TreeData/*/tree.json`
+- **Query `poe.ninja`'s live PoE2 Currency Exchange API** instead of relying on stale prices:
+  - Endpoint: `https://poe.ninja/poe2/api/economy/exchange/current/overview?league=<LEAGUE_URL_ENCODED>&type=<TYPE>` (include a descriptive `User-Agent`).
+  - Supported `type` values: `Currency`, `UncutGems`, `Forgemarks`, `Abyss`, `Verisium`, `Fragments`, `Essences`, `Runes`, `SoulCores`, `Idols`, `Delirium`, `Breach`.
+  - Always check **`core.rates`**, **`lines[].primaryValue`** (in Divines), **and `lines[].volumePrimaryValue`** (daily volume in Divines):
+    - `< 1 Div` volume = very thin/skewed (wide spread, unreliable fill).
+    - `1–10 Div` = moderate/thin (verify live Ange book).
+    - `15+ Div` = genuinely liquid.
+- **Ange (Currency Exchange) vs. Exiled Exchange 2 / Merchant Tabs:**
+  - Exiled Exchange 2's top summary uses lagged hourly averages, while its bottom table shows Merchant/stash tab listings (often stale/AFK `1 Regal` listings that buyers skip for Instant Buy).
+  - For thin stackables (low-lvl Uncut Gems, Lesser/Regular Runes & Essences, crafting mats), **always price off Ange's live `Competing Trades` (`Alt` hover)**—buyers pay a big Instant Buy premium.
+  - Route minor currencies through **Exalted Orbs** and watch **Gold fees**.
+
+## 2. Trade Search & Valuation Rules
+- **Trade is global across gateways** (all regions share the same league economy).
+- **Click any stat line in Trade results** (`Physical DPS`, `Physical Damage`, `Armour`, or any mod) to sort the entire search by that stat.
+- **Hidden `+20%` Quality assumption:** Trade's displayed `Physical DPS` and `Armour` lines assume `+20%` Quality. Always normalize quality and socketed runes when comparing against an already-upgraded item.
+- **`EXPLICIT` vs. `PSEUDO` filters:**
+  - Use **`EXPLICIT`** filters for Life and Armour on Armour pieces so socketed Runes (`Body Rune`, `Iron Rune`) and Strength-to-Life don't pollute search results.
+  - Use **`PSEUDO` `+#% total to <Element/Chaos> Resistance`** on Rings/Amulets so Trade automatically matches every combination of implicit (`Sapphire` / `Topaz` / `Prismatic` / `Amethyst` / `Two-Stone`) + `All Elemental Resistances` + single + hybrid resists in a single search.
+- **Filter discipline (`Count` & avoiding multi-mod taxes):**
+  - Never set `Count: Min 3` on a 3-suffix armour piece when 1 suffix is already locked (e.g., `Armour-to-Ele`)—that leaves only 2 open suffixes!
+  - **Split jobs across slots** instead of forcing 5–6 exact mods onto one item (e.g., avoid the "4-resist Ring tax" or forcing low-impact Flat Phys onto `+2 Melee` Gloves).
+  - Always set **`Item Rarity: Non-Unique`** (or `Rare`) and **`Requirements → Max Int / Dex / Str`** when searching rare martial weapons/armour so off-stat bases don't flood results.
+  - Always set **`Corrupted: No`** on un-anointed Amulets and un-catalyzed Jewellery.
+- **Slow slams scale off per-hit damage, not APS-inflated pDPS:** Sort weapons by **`Physical Damage`** (average hit) rather than blindly sorting by `Physical DPS`.
+- **Snipe-proofing rare crafting bases you drop:** Whenever you find an **Uncorrupted 3–4 mod** high-ilvl endgame base with a **T1 chase mod** (e.g., `+5 Melee` on top-base `Greatsword`, `+3 Skills` Amulet, T1 `% Phys`), always price-check by **exact Base Type + `Corrupted: No`** (not generic category floors full of 6-mod bricks)—or list high first and walk the price down.
+
+## 3. Trade League Golden Rule: Buy vs. Self-Craft
+- **Default rule in Trade League (Day 3+): SELL crafting materials, BUY finished leveling/midgame gear.**
+  - Crafting currencies (`Essences`, `Abyss Bones`, `Forgemarks`, `Greater`/`Perfect` orbs, `Vaal Orbs`) are priced by **endgame crafters and twink makers**, not campaign value.
+  - Never burn 5–15 Exalts of crafting mats on temporary leveling gear when selling them on Ange buys multiple finished 2–5 Exalt upgrades.
+- **When self-crafting *does* make sense in Trade League:**
+  1. Near-free currencies (`Transmute`, `Augment`, salvaged `Artificer's`, ~1 Exalt mats).
+  2. Dead trade brackets where no finished listings exist.
+  3. True endgame (`ilvl 81+` / multi-Divine crafts) or **Endgame Self-Runeforging / Unique Vaaling arbitrage** where finished market listings carry large convenience markups.
+  4. **SSF or Day 1–2 league start.**
+- **Basic SSF / Day-1 2H Physical Weapon Craft:** Start from a **Magic** base with high **`% Increased Physical Damage`** → apply **`Essence of Abrasion`** (guaranteed Flat Phys + upgrades to Rare) → add 2 sockets + `Iron Runes`.
+
+## 4. Vaal Orb Corruption Rules (Unique vs. Rare)
+- **ALWAYS finish Quality, Artificer's Sockets, Anointing, Catalysts, and Runeforging BEFORE corrupting!** (Runes inside existing sockets can still be overwritten after corruption, but Quality, Sockets, Anoints, Catalysts, and Runeforging are permanently locked.)
+- **On Unique Items (4 equal `25%` outcomes — NEVER bricks into a trash Rare!):**
+  1. `25%` — **Add `+1` Extra Socket** (keeps all rolls intact; only on socketable slots—not Rings/Amulets/Belts/Caster weapons).
+  2. `25%` — **Add Corrupted Enchant** (keeps all rolls + adds a red bonus mod).
+  3. `25%` — **No Change** (just Corrupted).
+  4. `25%` — **Reroll numerical values (`0.78×` to `1.22×`)** — only outcome that can downgrade stats, and half the time it over-rolls *above* max!
+  - **`Omen of Corruption`** removes the `25%` "No Change" outcome, raising `+1` Socket chance to **`33.3%` (1-in-3)**.
+- **On Rare Items (HIGH BRICK RISK!):**
+  - The `25%` reroll outcome acts like **1–3 Chaos Orbs**, deleting and replacing existing mods with random trash. **Never Vaal multi-Divine core Rare gear** unless you can casually replace a bricked piece.
+
+## 5. Jewellery Catalysts, Flasks, Charms & Gems
+- **Jewellery Catalysts (Breach):**
+  - Quality currency for uncorrupted Rings & Amulets (`+1%` per Catalyst on Rare/Unique up to `20%`, or `40%` on `Breach Rings`). Buy regular Catalysts (skip `Refined ... Catalyst`, which are for Jewels).
+  - Boosts **both Implicit and Explicit** mods matching the tag by `+20%` (rounded down). Elemental Catalysts (`Tul's` Cold, `Esh's` Lightning, `Xoph's` Fire) also boost `+All Elemental Resistances` because that line carries all three elemental tags.
+  - **Cheap-unique check:** Before spending hundreds of Exalts catalyzing a cheap unique ring (e.g., `Polcirkeln`), check if a max-roll or Corrupted-enchant copy on Trade costs a fraction of the Catalysts!
+- **Flasks & Charms:**
+  - **`Glassblower's Baubles`** add up to `20%` Quality (`+20%` recovery) on **Life & Mana Flasks**, **NOT on Charms** (Charm quality is drop-only).
+  - **Top Magic `Ultimate Life Flask` mods (`ModFlask.lua`):** Prefixes `Bubbling` (`28–30%` Instant, zero recovery penalty), `Seething` (Instant, `50%` less recovery), `Saturated` (`76–80%` Amount, ilvl 83), `Cautious` (`91–100%` more on Low Life, ilvl 82); Suffixes `of the Sylvan` (`0.25` Charges/s), `of the Chemist` (`30–32%` reduced Charges/use, ilvl 83), `of the Eternal` (`63–70%` Charges gained, ilvl 82).
+  - **Top Magic Charm mods (`ModCharm.lua`):** Prefixes `Sunburst` (`+355–500` Guard, ilvl 75+), `Evergreen` (`Recover 285–350 Life`, ilvl 76+); Suffixes `of the Sylvan`, `of the Chemist`/`Brewer`, `of the Eternal`/`Perpetual`.
+  - Finished Magic Flasks/Charms on Trade are usually far cheaper than rolling them yourself.
+- **Skill & Support Gem Mechanics:**
+  - **Support `Cost Multiplier` (e.g. `130%`) ONLY scales Mana/Life cast cost—NEVER Spirit reservation.**
+  - **Support Gem attribute requirements** are cumulative across the entire character (`+5` Str/Dex/Int per Red/Green/Blue support). `+1` Level from Mastery supports does **not** raise attribute requirements.
+  - **Exact Gem Stat Requirement Formula (`CalcTools.lua`):**
+    `req = round((5 + (reqLevel - 3) * 1.7) * (multi / 100)^0.9) + 4` (0 if `< 8` or `multi == 0`).
+  - **Whetstone Quality scaling:** Blacksmith's Whetstones grant less quality per orb on higher-ilvl weapons (e.g., `+2%` per Whetstone on mid-ilvl bases → 10 needed for `20%`). Use self-found Whetstones during campaign or buy already-qualitied used uniques.
+- **Weapon Set Passive Points & Tree QoL:**
+  - The campaign grants **`24` Weapon Set Passive Skill Points** that can allocate differently between **Weapon Set I** and **Weapon Set II**.
+  - Clicking the **Weapon Lock (`I / II`)** lets a single weapon run two distinct passive trees automatically by binding different skills to Set I vs. Set II.
+  - When swapping to a different Set II weapon, watch for **lost attributes** (e.g., losing `+Int` on Set I can disable Set II Spirit skills unless Set II travel nodes cover the Int!).
+  - **In-place Attribute Node Swap:** Talk to The Hooded One → Refund Passives → click directly on an allocated `+5 Attribute` travel node to switch Str/Dex/Int in place without refunding anything past it.
+- **Miscellaneous Endgame QoL:**
+  - **Gold farming:** Mass-ID rare drops from high-tier maps via The Hooded One (`Ctrl + Click`) and vendor them; skip white items.
+  - **Junk Uniques & Jewels:** Disenchant 1-Regal trash uniques for **Chance Shards** (`10 = 1 Orb of Chance`). Use the Act 3 **Reforging Bench** (3-to-1) on unwanted uncorrupted Jewels.
+  - **ToS Compliance:** Only use read-only/offline helpers (PoB2, Exiled Exchange 2, NeverSink filters); never use automation, multi-action macros, or memory reading.
