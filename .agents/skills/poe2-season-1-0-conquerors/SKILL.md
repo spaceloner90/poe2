@@ -15,7 +15,7 @@ description: >-
 ## 1. Verisium Runeforging & Runic Ward (Patch 1.0)
 - **Unique Runeforging (`Base → Runeforged → Runemastered`):**
   - Upgrades low-level uniques at the Forgemaster's Bench using Refined Verisium + Expedition boss Crests (`type=Verisium` on `poe.ninja`).
-  - **Endgame Self-Runeforging Arbitrage:** Always price-check `uncorrupted high-ilvl/high-roll base unique + Verisium + Boss Crest` on Ange vs. finished Runeforged listings on Trade. Finished copies often carry huge markups (e.g., self-Runeforging an `ilvl 79+` `Runeforged Tidebreaker` for ~10c vs. 1–2+ Div on Trade).
+  - **Endgame Self-Runeforging Arbitrage:** Always price-check `uncorrupted high-ilvl/high-roll base unique + Verisium + Boss Crest` on Ange vs. finished Runeforged listings on Trade. Finished copies often carry huge markups (e.g., self-Runeforging an `ilvl 79+` `Runeforged Tidebreaker` for ~10c vs. 1–2+ Div on Trade). **Gold-tax caveat:** Buying bulk Verisium on Ange costs **`~100k` Gold per craft**—great for making 1 personal weapon, **bad** for spamming Vaal-3-socket attempts when low on Gold!
   - **Guardrails:** Corrupted uniques **cannot** be Runeforged. Item-granted skill levels scale off **`Item Level`**—buy `ilvl 78–82+` bases. Never recommend multi-Chaos Runeforged uniques for casual campaign leveling when 1–2 Exalt rares beat them.
 - **Non-Unique Runic Ward Forging (`Verisium Anvil`):**
   - Converts non-unique Armour into a `Runeforged` base granting **Runic Ward** (extra hit pool beneath Life absorbing fatal hits at 1 HP; regens 5%/s; does not benefit from Leech/Flasks).
@@ -46,9 +46,13 @@ description: >-
 
 ## 4. Amulet Anointing, Conquerors Mechanics & Patch 1.0.1 Highlights
 - **Amulet Anointing (Instilling):** Uses **3 Liquid Emotions** (renamed from Distilled Emotions; `poe.ninja` `type=Delirium`). Unlocked in Endgame via **The Withered Willow**: enter a Delirium Mirror in a map → complete *"Strange Reflection"* (free Elder Madox) → visit The Withered Willow → kill **5 Map Bosses while Delirium fog is active** → unlocks the **Decanter of Madness**.
-- **Conquerors of Wraeclast League Mechanics:**
+- **Conquerors of Wraeclast League Mechanics (League-Exclusive vs. Core):**
+  - **League-Exclusive (highest risk of going legacy / nerfed next season):** **Forgemarks** multi-Fracture crafting & Sanguar/Crimson Wildwood items (`Sanguar Oil/Resin`, `Auric Gold`, `Sovereign Iron`, `Undying Hide`, `Bloodvials`, `Essence of the Sanguar`, `Bloodbound Essence`), Conquerors Stronghold / Army / **Sevira, Sovereign of Silas** drops (`Goldshaper`, `Bat Idol`), and seasonal Challenge MTX (`H` → Challenges). *(Expedition, Verisium Runeforging, `Aldur's Legacy`, Trial of Chaos, Breach, Delirium, Ritual, and Atziri's Temple are core systems.)*
   - **Green Flags:** Optional encounters unlocking troop types for Varric's army (no permanent character stats). Clear ones on your path; skip full-clearing dead ends.
   - **Patch 1.0.1 changes:** Added `Enriched Crimson` / `Bloodstone Amulets`; removed Mausoleum slog before **Sevira, Sovereign of Silas** and buffed her to Pinnacle loot + unlimited revives + **Corrupted Blood** skills; overhauled Sanguar Essences (`Essence of the Sanguar`, `Bloodbound Essence`, `Bat Idol`, `Goldshaper` mace); rounded up Tablet effect reductions.
+- **Patch 1.0 Expedition & Verisium Farming:**
+  - Start with cheap `1–2c` Tablets while unlocking your Expedition Atlas tree (`Sown Seeds` first for `+50%` Logbook drops → Grand Expeditions; `Strategic Advantage → Speed` for faster blasts) before paying `15c+` for top-roll **`+(30–40)% Surpassing chance to contain an additional Verisium Remnant`** Tablets.
+  - **Remnants apply FORWARD** (hit `Verisium Remnants`, `Quantity/Rarity`, and `Runic Monsters` on blasts 1–2, then sweep giant skulls on sticks). **Always read yellow immunity lines** (never detonate `Immune to Physical Damage` on pure-Phys builds!).
 
 ## 5. Acts 1–6 Campaign `24/24` Weapon Set Passives Checklist
 - Check top-right of the Passive Tree (`Weapon Set: 24/24`; `/passives` may print nothing or be filtered).

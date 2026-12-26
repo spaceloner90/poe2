@@ -41,7 +41,8 @@ description: >-
   - **Split jobs across slots** instead of forcing 5–6 exact mods onto one item (e.g., avoid the "4-resist Ring tax" or forcing low-impact Flat Phys onto `+2 Melee` Gloves).
   - Always set **`Item Rarity: Non-Unique`** (or `Rare`) and **`Requirements → Max Int / Dex / Str`** when searching rare martial weapons/armour so off-stat bases don't flood results.
   - Always set **`Corrupted: No`** on un-anointed Amulets and un-catalyzed Jewellery.
-- **Slow slams scale off per-hit damage, not APS-inflated pDPS:** Sort weapons by **`Physical Damage`** (average hit) rather than blindly sorting by `Physical DPS`.
+- **Slow slams scale off per-hit damage, not APS-inflated pDPS:** On fixed-windup slams like Sunder (`Base Time = 1/APS + 0.7s`), *local* weapon Attack Speed only scales at ~50% efficiency while *global* Attack Speed scales 100%. **Click the `Physical Damage: XXX-YYY` line** on Trade results to sort by average hit—or set **`Weapon Filters → Attacks per Second: Max 1.15`** alongside `Physical DPS` to eliminate APS-inflated listings.
+- **Exceptional White Bases:** Drop literally prefixed **`Exceptional ...`** with uncorrupted `21–30%` Quality and/or `+1` Extra Socket (`3`-socket 2H/Body, `2`-socket Helm/Gloves/Boots/1H). Always price-check `ilvl 81–82+` top endgame Exceptional bases by exact Base + Quality/Sockets + `ilvl` (can reach dozens to `100+` Divines).
 - **Snipe-proofing rare crafting bases you drop:** Whenever you find an **Uncorrupted 3–4 mod** high-ilvl endgame base with a **T1 chase mod** (e.g., `+5 Melee` on top-base `Greatsword`, `+3 Skills` Amulet, T1 `% Phys`), always price-check by **exact Base Type + `Corrupted: No`** (not generic category floors full of 6-mod bricks)—or list high first and walk the price down.
 
 ## 3. Trade League Golden Rule: Buy vs. Self-Craft
@@ -62,7 +63,7 @@ description: >-
   2. `25%` — **Add Corrupted Enchant** (keeps all rolls + adds a red bonus mod).
   3. `25%` — **No Change** (just Corrupted).
   4. `25%` — **Reroll numerical values (`0.78×` to `1.22×`)** — only outcome that can downgrade stats, and half the time it over-rolls *above* max!
-  - **`Omen of Corruption`** removes the `25%` "No Change" outcome, raising `+1` Socket chance to **`33.3%` (1-in-3)**.
+  - *(Note: `Omen of Corruption` from Early Access is no longer listed on Ange in Patch 1.0—use bare Vaal Orbs directly, or check Atziri's Temple corruption currencies like `Crystallised Corruption` for gems / `Vaal Blacksmith's Infuser` for weapon quality.)*
 - **On Rare Items (HIGH BRICK RISK!):**
   - The `25%` reroll outcome acts like **1–3 Chaos Orbs**, deleting and replacing existing mods with random trash. **Never Vaal multi-Divine core Rare gear** unless you can casually replace a bricked piece.
 
@@ -88,6 +89,8 @@ description: >-
   - When swapping to a different Set II weapon, watch for **lost attributes** (e.g., losing `+Int` on Set I can disable Set II Spirit skills unless Set II travel nodes cover the Int!).
   - **In-place Attribute Node Swap:** Talk to The Hooded One → Refund Passives → click directly on an allocated `+5 Attribute` travel node to switch Str/Dex/Int in place without refunding anything past it.
 - **Miscellaneous Endgame QoL:**
-  - **Gold farming:** Mass-ID rare drops from high-tier maps via The Hooded One (`Ctrl + Click`) and vendor them; skip white items.
+  - **Tier 16 Waystones & Atlas Sharing:** Tier 15 is the highest natural Waystone drop—**Tier 16s are created ONLY by Vaal-corrupting 6-mod T15s** (`+1` Tier). Save T16s for **Irradiated + Corrupted/Cleansed** (`Area Lvl 81–82`) nodes for max XP and `ilvl 82–84` drops. Atlas exploration, all Atlas Passive Trees, Gold, Stash, Withered Willow, and Stronghold are **100% shared across characters in the same league**.
+  - **Gold farming:** Mass-ID rare drops from high-tier maps via The Hooded One (`Ctrl + Click`) and vendor them; skip white items. For raw map Gold + XP, stack **`Breach Tablet`** (`Uses Remaining: Min 8`) with **`Map has #% increased number of Rare Monsters`** / `Breaches spawn an additional Rare Monster` / `Pack Size` / `Gold found` (Gold scales off Rare monster density, not plain `+Gold%` on empty maps). For huge instant Gold (`500k–2M+`), join **`Castaway`** Unique Map runs (verify 5–6 player party + open portals before paying per-map). `Omen of Bartering` (~7 Ex) is highly random/volatile (can roll below 1× or multi-×; tedious vs. `Castaway`/Breach).
+  - **In-Game Trade Logs & Chat Commands:** Merchant Tab *sales* appear in **Ange → `Manage Shop` → `History`** (and `pathofexile.com/trade2` History); PoE2 keeps no built-in receipt for Instant Buy *purchases* or face-to-face trades (`logs/Client.txt` only). Switch chat channels with `/global <n>` or `/trade <n>` (`820`/`821` for sharing/carries; `J` for Public Parties); press `H` → `Challenges` for league challenge MTX and `K` for Cosmetics.
   - **Junk Uniques & Jewels:** Disenchant 1-Regal trash uniques for **Chance Shards** (`10 = 1 Orb of Chance`). Use the Act 3 **Reforging Bench** (3-to-1) on unwanted uncorrupted Jewels.
   - **ToS Compliance:** Only use read-only/offline helpers (PoB2, Exiled Exchange 2, NeverSink filters); never use automation, multi-action macros, or memory reading.
