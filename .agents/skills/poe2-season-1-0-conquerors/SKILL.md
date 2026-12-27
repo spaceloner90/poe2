@@ -55,10 +55,15 @@ description: >-
 - **Patch 1.0 Expedition & Verisium Farming:**
   - Start with cheap `1–2c` Tablets while unlocking your Expedition Atlas tree (`Sown Seeds` first for `+50%` Logbook drops → Grand Expeditions; `Strategic Advantage → Speed` for faster blasts) before paying `15c+` for top-roll **`+(30–40)% Surpassing chance to contain an additional Verisium Remnant`** Tablets.
   - **Remnants apply FORWARD** (hit `Verisium Remnants`, `Quantity/Rarity`, and `Runic Monsters` on blasts 1–2, then sweep giant skulls on sticks). **Always read yellow immunity lines** (never detonate `Immune to Physical Damage` on pure-Phys builds!).
-  - **Runeshape Combinations Alloy Value Tiers (`poe.ninja` `type=Verisium`, since `Ctrl + D` doesn't work in the menu):**
-    - **S-Tier Jackpots:** `Celestial Alloy` (~`0.5 Div` / `13c`) >> `Transcendent Alloy` (~`4.7c`), `The Runefather's Alloy` (~`4.5c`), `Sovereign Alloy` (~`3.5c`).
-    - **A-Tier Solid:** `The Runebinder's Alloy` (~`2.4c`), `Protective Alloy` (~`2.2c`), `Runic Alloy` (~`1.5c` — great when offered as `2×` for 3 runes!), `Prismatic Alloy` (~`1.5c`), `Adaptive Alloy` (~`1.2c`).
-    - **Filler / Skip:** `Expansive`, `Mystic`, `Cyclonic`, `Swift` (~`0.3–0.5c`). *(Also `Olroth's Crest of the Sun` ~`2.1c`, `Liquid Verisium` ~`1.3c`.)*
+  - **Runeshape Combinations Value Tiers (`poe.ninja` `Verisium` + `Runes`, since `Ctrl + D` doesn't work in the menu):**
+    - **Alloys:** **S-Tier:** `Celestial Alloy` (~`0.52 Div` / `13c`) >> `Transcendent` (~`4.7c`), `The Runefather's` (~`4.5c`), `Sovereign` (~`3.5c`). **A-Tier:** `The Runebinder's` (~`2.4c`), `Protective` (~`2.2c`), `Runic` (~`1.5c` — great at `2×`), `Prismatic` (~`1.5c`), `Adaptive` (~`1.2c`). **Skip:** `Expansive`, `Mystic`, `Cyclonic`, `Swift` (~`0.3–0.5c`). *(Also `Olroth's Crest of the Sun` ~`2.1c`, `Liquid Verisium` ~`1.3c`.)*
+    - **Runes:**
+      - **Mega Jackpots (`5–162 Div`):** `Aldur's Legacy` (`~162 Div`), `Emergent Vigour` (`~13 Div`), `Emergent Protection` (`~10.4 Div`), `Emergent Possibility` (`~5.3 Div`) *(watch trap: `Emergent Instinct` is only `~7.5 Ex`!)*.
+      - **Multi-Divine (`1.5–3.4 Div`):** `Greater Rune of Alacrity` (`~3.4 Div`), **ANY `Perfect ... Rune`** (`1.5–2.2 Div`), `Astrid's Creativity` (`~1.6 Div`).
+      - **S-Tier (`8.8–17.3c` / `0.38–0.74 Div`):** `Serle's Triumph` (`17c`), `Masterwork Rune` (`12.6c`), `Cadigan's Epiphany` (`12.5c`), `Greater Rune of Leadership` (`12.5c`), `Uhtred's Sidereus` (`11c`), `Katla's Gloom` (`8.9c`), `Kolr's Hunt` (`8.8c`).
+      - **A-Tier (`2–4.6c`):** `Greater Rune of Nobility`, `Vorana's Carnage`, `Farrul's Rune of the Chase`, `Rune of Renown`, `Rune of Foundations`, `Greater Rune of Tithing`, `Rune of Reach`, `Hedgewitch Assandra's`, `Medved's Tending`, `Betrayal of Aldur`.
+      - **Skip / Bulk (`< 0.5c` / `0.5–7 Ex`):** Virtually ALL **`Warding Rune of ...`** (`Heart` maxes at `6 Ex`), virtually ALL **`Ancient Rune of ...`** (`Splinters` maxes at `7 Ex`), `Passion`/`Breath`/`Ire of Aldur`, `Thrud's Might`, and `Emergent Instinct`.
+    - **Exclusive `Skill Level 20` Kalguuran Skill Gems (6-rune crafts):** Cannot be cut from Uncut Gems—check the in-game Trade Market (`Gem Level: Min 20`) before picking low-tier runes/alloys. Top meta demand: **`Wardbound Minions`**, **`Rain of Blades`**, **`Voltaic Barrier`**, **`Hollow Shell`** (`Explosive Transmutation` & `Animus Splinters` are niche).
 
 ## 5. Acts 1–6 Campaign `24/24` Weapon Set Passives Checklist
 - Check top-right of the Passive Tree (`Weapon Set: 24/24`; `/passives` may print nothing or be filtered).
@@ -89,5 +94,5 @@ description: >-
   - **Basic Orbs:** Never burn `Greater` / `Perfect` Transmute, Augment, Regal, Chaos, or Exalted Orbs on campaign gear.
 - **Ascendancy Entry Keys:** **3-Floor `Djinn Baryas` (`Area Level 60–74`)** cost `~100 Ex` because T11–T15 maps only drop 4-floor Baryas—skip buying them and run a cheap 10-trial lvl 75+ `Inscribed Ultimatum` + 3 Fates (zero Honour!) for 7th/8th Ascendancy.
 - **Low-Tier Waystones (T1–T3):** T1 sells ~4–5 Ex, T2–T3 ~3 Ex; Doryani stocks limited batches per level-up and scales upward as you clear higher tiers.
-- **White Chance-Orb Bases (NeverSink `1.0.1a`):** **`Heavy Belt`**, **`Utility Belt`**, **`Silver Charm`**, and Exceptional (`Quality >= 24%` or extra socket) whites. *(Unlike EA 0.1, `Astramentis` and `Dream Fragments` are cheap in 1.0, so white `Stellar Amulet` / `Sapphire Ring` are no longer big Chance bases.)*
+- **White Chance-Orb Bases (NeverSink `1.0.1a`):** **`Heavy Belt`** (`Headhunter`), **`Utility Belt`** (`Mageblood` / `Cat O' Nine Tails` — requires **`ilvl 55+`**; use bare `Orb of Chance` and skip `Omen of Chance` on regular white bases since `Omen` only prevents poofing and costs far more than a plain base; `Ingenuity` is King in the Mists boss-only), **`Silver Charm`**, and Exceptional (`Quality >= 24%` or extra socket) whites. *(Unlike EA 0.1, `Astramentis` and `Dream Fragments` are cheap in 1.0, so white `Stellar Amulet` / `Sapphire Ring` are no longer big Chance bases.)*
 - **Ignore Twink Showcase Listings:** Low-level bases inflated via ilvl-35 `Sanguar Resin` for dozens of Divines are twink flexes, not endgame upgrades.

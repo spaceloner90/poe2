@@ -5,7 +5,7 @@
 
 ## 1. Snapshot
 - **Class / Ascendancy:** Slam Warrior — **Titan** (`8/8` Ascendancy complete via zero-Honour Trial of Chaos + Trialmaster)
-- **Level / Content:** **Level 90** (~45+ hours played, `113` passives) — Clearing Endgame **Tier 15–16 Maps** & **30-Room Trial of Chaos** deathless
+- **Level / Content:** **Level 90 — Season Retired** (~45+ hours played, `113` passives) — Cleared Endgame **Tier 15–16 Maps**, **30-Room Trial of Chaos** (deathless), & **Sevira, Sovereign of Silas** (`Pale Sovereign's Demand` + `Sovereign Iron`; retired with `~50 Div` Eternal Realm portfolio)
 - **Campaign Passives:** **`24/24`** Weapon Set Passive Skill Points complete
 - **Permanent Quest Choice:** **Venom Draught of the Veil** (`+30%` Elemental Ailment Threshold)
 - **Attributes:** **`253` Str / `49` Dex / `50` Int** *(swapped 2× `+5 Str` travel nodes → `+5 Int` in place to unlock Lvl 19–20 `Time of Need` & Lvl 12 `Herald of Ice`)*
